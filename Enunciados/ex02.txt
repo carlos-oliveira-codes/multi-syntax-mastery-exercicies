@@ -1,0 +1,2 @@
+Você foi designado para criar um programa para um restaurante. 
+O programa deve solicitar ao cliente a quantidade de cada lanche adquirido e calcular o total da compra com base nos preços unitários dos itens. 

@@ -1,0 +1,14 @@
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\bin\Debug\net10.0\ex01.exe
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\bin\Debug\net10.0\ex01.deps.json
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\bin\Debug\net10.0\ex01.runtimeconfig.json
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\bin\Debug\net10.0\ex01.dll
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\bin\Debug\net10.0\ex01.pdb
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.AssemblyInfoInputs.cache
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.AssemblyInfo.cs
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.csproj.CoreCompileInputs.cache
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.dll
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\refint\ex01.dll
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.pdb
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ex01.genruntimeconfig.cache
+C:\Users\sever\Documents\Estudos T.I\Multi_Sintaxe_Exercicies\C#\ex01\obj\Debug\net10.0\ref\ex01.dll

@@ -1,0 +1,3 @@
+Você foi designado para criar um programa para um caixa de supermercado. 
+O programa deve solicitar ao cliente a quantidade de cada produto adquirido e calcular o total da compra com base nos preços unitários dos itens. 
+Utilize os conceitos de atribuição, entrada e saída de dados para implementar o programa.
